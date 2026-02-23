@@ -1,0 +1,44 @@
+.accountHeader {
+  margin: 2vw;
+  font-size: 80px;
+}
+
+.accountHeader td {
+  padding-left: 2vw;
+}
+
+#user_icon {
+  padding: 2vw;
+  margin: 2vw;
+  background-color: var(--color-container-bg);
+  border-radius: 100%;
+  border: 0.5vw solid;
+  height: 5vw;
+  width: 5vw;
+  line-height: 5vw;
+  text-align: center;
+  font-size: 70px;
+}
+
+.textContainer {
+  margin: 2vw;
+  background-color: var(--color-container-bg);
+  border: 1vw solid var(--color-container-border);
+  border-radius: 1vw;;
+}
+
+.textContainer td {
+  padding: 2vw;
+  font-size: 40px;
+}
+
+.textBg {
+  margin: 1vw;
+  background-color: var(--color-accent-light);
+  border-radius: 1vw;
+}
+
+.contentSubheader {
+  font-size: 5px;
+  color:black;
+}
