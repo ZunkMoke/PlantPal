@@ -1,0 +1,151 @@
+:root {
+  /* Primary colors - greens */
+  --color-primary: #87e194;      /* Main green */
+  --color-primary-dark: #1c624c; /* Darker variant */
+  --color-primary-light: #C8E6C9;
+
+  /* Accent colors - earthy tones */
+  --color-accent: #524b37;       /* Earthy brown */
+  --color-accent-light: #fcffec;
+
+  /* Neutral colors */
+  --color-bg: #F5F5F5;           /* Soft off-white background */
+  --color-surface: #FFFFFF;      /* Cards or containers */
+  --color-text: #0B5351;         /* Main text */
+  --color-text-light: #757575;   /* Subtle text */
+
+  /* Alerts or status */
+  --color-success: #81C784;
+  --color-error: #E57373;
+  --color-warning: #FFB74D;
+}
+/* Global Styles */
+body{
+    font-family: fantasy;
+    font-weight: lighter;
+    color: var(--color-text);
+    background: linear-gradient(130deg ,#fcffec, #C8E6C9);
+    line-height: 1.6;
+}
+/*Login Page and Search Bar Styles*/
+.input-box input {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.input-box input:focus {
+  border-color: #667eea;
+  outline: none;
+}
+
+.login-body {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, var(--color-accent-light), var(--color-primary));
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wrapper {
+  background-color: var(--color-accent-light);
+  padding: 2.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.wrapper h1 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+.btn {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #57ba66;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #50ae56;
+}
+.login-body {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, var(--color-accent-light), var(--color-primary));
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+/*Nav Bar Styles*/
+#logo {
+    width: 100px;
+    background-color: #FCFFECFF;
+    border-radius: 10%;
+    margin: 10px;
+}
+#header_bar {
+    width: 100%;
+    background-color: #A7D49B;
+}
+
+td {
+    width: 20%;
+}
+h1 a {
+    font-size: 50px;
+    color: var(--color-text);
+    font-weight: lighter;
+    text-decoration: none;
+}
+.navbutton {
+  color:var(--color-text);
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.navbutton:hover {
+  background-color: var(--color-primary-light);
+}
+
+/* Home Page Styles */
+h2 {
+    text-align: center;
+    font-size: 80px;
+}
+
+
+.background {
+    background-color: #fcffecff;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.container1 {
+    display: flex;
+    flex-direction: row;
+    align-items: left;
+    justify-content: center;
+    width: 90%;
+    margin: auto;
+    background-color: #A7D49B;
+    border: 5px, solid var(--color-primary-light);
+    border-radius: 10px;
+}

@@ -1,0 +1,58 @@
+/*
+*   Ben Burris - 10/17/25
+*/
+
+/* heading text used for top bar links to other pages */
+h1 a {
+    font-size: 50px;
+    color: #0B5351;
+    font-family: fantasy;
+    font-weight: lighter;
+    text-decoration: none;
+}
+
+h2 {
+    text-align: center;
+    font-size: 80px;
+    color: #0B5351;
+    font-family: fantasy;
+    font-weight: lighter;
+}
+
+#header_bar {
+    width: 100%;
+    background-color: #A7D49B;
+}
+
+#info_box {
+    margin: auto;
+    width: 90%;
+    background-color: #A7D49B;
+    border: 15px, solid,#92AC86;
+}
+
+#logo {
+    width: 100px;
+    background-color: #FCFFECFF;
+    border-radius: 10%;
+    margin: 10px;
+}
+
+td {
+    width: 20%;
+}
+
+p {
+    text-align: center;
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #595959;
+}
+
+/*Background color*/
+body {
+  background-color: #FFFFFF; /* Green background for entire page */
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
