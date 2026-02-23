@@ -1,0 +1,40 @@
+{
+  "sqltools.connections": [
+    {
+      "mysqlOptions": {
+        "authProtocol": "default",
+        "enableSsl": "Enabled",
+        "ssl": {
+          "ca": "/home/tphelps/development/school/cs-330/project/cs330-2025-group02/backend/config/DigiCertGlobalRootG2.crt.pem"
+        }
+      },
+      "ssh": "Disabled",
+      "previewLimit": 50,
+      "server": "202508-cs330-001-85914-group02-mysql-db.mysql.database.azure.com",
+      "port": 3306,
+      "driver": "MySQL",
+      "name": "cs330",
+      "password": "EatShitPitt!2025.01",
+      "database": "mysql",
+      "username": "mysqladmin"
+    },
+    {
+      "mysqlOptions": {
+        "authProtocol": "default",
+        "enableSsl": "Enabled",
+        "ssl": {
+          "ca": "C:\\Users\\jake_\\git\\cs330-2025-group02\\backend\\config\\DigiCertGlobalRootG2.crt.pem"
+        }
+      },
+      "ssh": "Disabled",
+      "previewLimit": 50,
+      "server": "202508-cs330-001-85914-group02-mysql-db.mysql.database.azure.com",
+      "port": 3306,
+      "driver": "MySQL",
+      "name": "CS-330",
+      "database": "mysql",
+      "username": "mysqladmin",
+      "password": "EatShitPitt!2025.01"
+    }
+  ]
+}
