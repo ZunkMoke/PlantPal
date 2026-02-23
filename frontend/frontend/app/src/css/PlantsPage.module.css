@@ -1,0 +1,42 @@
+.body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.search {
+    display: flex;
+    justify-content: flex-start;
+    margin-left: 20px;
+    margin-top: -10px;
+    margin-bottom: 20px;
+}
+
+.displayPlants {
+    height: 56vh;
+    background-color: #A7D49B;
+    border: 10px solid #92AC86;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.displayPlants table {
+    table-layout: fixed;
+}
+
+.displayPlants img {
+  max-width: 10vw; /* shrink image size */
+  height: auto;     /* maintain aspect ratio */
+  display: block;
+  margin: 0 auto;
+}
+
+.displayPlants td {
+  padding-left: 4vw;
+  padding-right: 4vw;
+}
+
+.displayPlants a {
+  color: #0b5351;
+  text-decoration: none;   /* remove underline */
+}
