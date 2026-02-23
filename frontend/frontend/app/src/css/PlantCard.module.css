@@ -1,0 +1,84 @@
+/* Make sure body div spans full width */
+.body {
+  display: flex;
+  flex-direction: column;   /* horizontal layout */
+  width: 100vw;
+  gap: 20px;             /* space between map and sidebar */
+  padding: 20px;
+  box-sizing: border-box; /* include padding in width */
+  margin-top: 0vh;
+  align-items: center;
+}
+
+.stomach {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 8vw;
+}
+
+.left {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  min-width: 40vw;
+  height: 58vh;
+  align-items: center;
+  gap: 15px;
+  background-color: #A7D49B;
+  border: 10px solid #92AC86;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.search {
+  margin-top: 15px;
+}
+
+.plantFeatures {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 1rem;
+  align-items: start;
+  min-width: 80%;
+  background-color: #fcffec;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 27vw;
+  height: auto;
+  justify-content: center;
+  align-items: center;
+}
+
+.image {
+  min-width: 27vw;
+  height: auto;
+  border: 10px solid #92AC86;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.button {
+  background-color: #A7D49B;
+  color: #0b5351;
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.button:hover {
+  background-color: #92AC86;
+}
