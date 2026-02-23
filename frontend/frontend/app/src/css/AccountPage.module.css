@@ -1,0 +1,8 @@
+.accountHeader {
+  display: flex;
+  justify-content: center;
+}
+
+.userInfo {
+  justify-content: center;
+}
