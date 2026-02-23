@@ -1,0 +1,155 @@
+/* Root container */
+.plant-info-container {
+  font-family: Arial, sans-serif;
+  background-color: #f4f9f4;
+  padding: 20px;
+  max-width: 900px;
+  margin: 40px auto;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation bar */
+.nav-menu {
+  display: flex;
+  justify-content: flex-start;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.nav-menu button {
+  background-color: transparent;
+  border: none;
+  color: #2a6e3f;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 6px 12px;
+}
+
+.nav-menu button:hover {
+  text-decoration: underline;
+  background-color: #e0f0e0;
+  border-radius: 4px;
+}
+
+/* Section title */
+h2 {
+  color: #2a6e3f;
+  font-size: 24px;
+  margin-bottom: 16px;
+  cursor: pointer;
+}
+
+/* Search bar */
+.search-bar {
+  display: flex;
+  align-items: center;
+  background-color: #e0eae0;
+  padding: 10px 14px;
+  border-radius: 6px;
+  margin-bottom: 24px;
+  cursor: pointer;
+  box-shadow: inset 0 0 2px rgba(0, 0, 0, 0.1);
+}
+
+.search-bar input {
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  margin-left: 8px;
+  color: #333;
+  width: 100%;
+}
+
+/* Info section layout */
+.info-section {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+/* Info box */
+.info-box {
+  flex: 1;
+  min-width: 260px;
+  background-color: #dcebdc;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+}
+
+.info-box ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.info-box li {
+  margin-bottom: 10px;
+  cursor: pointer;
+  color: #2a6e3f;
+  transition: color 0.2s ease;
+}
+
+.info-box li:hover {
+  text-decoration: underline;
+  color: #1e4f2c;
+}
+
+/* Favorite button */
+.info-box button {
+  background-color: #a8d5ba;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #2a6e3f;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.info-box button:hover {
+  background-color: #91c9a8;
+}
+
+/* Plant image */
+.plant-image {
+  flex: 1;
+  min-width: 260px;
+  cursor: pointer;
+}
+
+.plant-image img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease;
+}
+
+.plant-image img:hover {
+  transform: scale(1.02);
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .nav-menu {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .info-section {
+    flex-direction: column;
+  }
+
+  .plant-info-container {
+    padding: 16px;
+  }
+
+  .info-box,
+  .plant-image {
+    min-width: 100%;
+  }
+}
